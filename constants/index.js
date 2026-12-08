@@ -124,6 +124,17 @@ export const faucetInfo = {
       image: "faucets/rockx.png",
       address: "0x5594F939d67f56AEDBE80Ff1E9bf776Fd691d960",
     },
+    {
+      name: "faucets.dev",
+      link: "https://faucets.dev/faucet/sepolia",
+      maxAmount: "0.3",
+      minAmount: "0.3",
+      recover: "24 Hours",
+      dailySupply: "None",
+      required: "Mainnet Balance",
+      image: "faucets/faucets-dev.svg",
+      address: "0x2442ab7632D5650775C0099b188D33540B7E959D",
+    },
   ],
   ArbSepolia: [
     {
@@ -246,6 +257,17 @@ export const faucetInfo = {
       required: "Mainnet Balance",
       image: "faucets/alchemy.png",
       address: "0x631e9b031b16b18172a2b9d66c3668a68a668d20",
+    },
+    {
+      name: "faucets.dev",
+      link: "https://faucets.dev/faucet/arbitrum-sepolia",
+      maxAmount: "0.3",
+      minAmount: "0.3",
+      recover: "24 Hours",
+      dailySupply: "None",
+      required: "Mainnet Balance",
+      image: "faucets/faucets-dev.svg",
+      address: "0x2442ab7632D5650775C0099b188D33540B7E959D",
     },
   ],
 };
